@@ -1,7 +1,6 @@
 name: refresh-and-deploy-pages
 
-# Cost containment: refresh and deploy only after an explicit manual request.
-# The existing published site is unchanged; scheduled data/AI refreshes are paused.
+# Refreshes and deploys on a schedule (every 15 minutes) and on manual request.
 on:
   workflow_dispatch:
     inputs:
@@ -9,6 +8,8 @@ on:
         description: Use the configured AI provider to select a verified fact
         type: boolean
         default: false
+  schedule:
+    - cron: '*/15 * * * *'
 
 permissions:
   contents: read
