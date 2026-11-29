@@ -273,11 +273,13 @@ function renderFocus(){
   $('focus-copy-link').hidden=!r;
   updatePageContext(r||null);
   if(!r){
+    const s=state.snapshot;
+    const leading=ACTIVITIES.filter(a=>a.key!=='sleep').map(a=>({...a,value:s.national.activities[a.key]})).sort((a,b)=>b.value-a.value)[0];
     $('focus-kicker').textContent='SELECT A REGION';
     $('focus-name').textContent='Canada';
-    $('focus-time').textContent='—';
-    $('focus-awake').textContent=pct(state.snapshot.national.awakePercent);
-    $('focus-dominant').textContent='—';
+    $('focus-time').textContent=local('America/Toronto',new Date(s.instant));
+    $('focus-awake').textContent=pct(s.national.awakePercent);
+    $('focus-dominant').textContent=leading?.short||'—';
     $('focus-copy').textContent='Choose a province or territory to inspect its reference clock, model context, and official data.';
     return;
   }

@@ -1737,10 +1737,8 @@ footer a {
     display:none
   }
   .map-legend {
-    flex-wrap:nowrap;
-    overflow-x:auto;
-    scrollbar-width:none;
-    -webkit-overflow-scrolling:touch
+    flex-wrap:wrap;
+    overflow-x:visible
   }
   .map-legend::-webkit-scrollbar {
     display:none
