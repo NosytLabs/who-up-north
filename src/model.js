@@ -18,7 +18,7 @@ export const PROVINCES = [
   { id: 'qc', name: 'Quebec', abbr: 'Que.', population: 9_016_222, tz: 'America/Toronto', clockLabel: 'Montréal' },
   { id: 'nb', name: 'New Brunswick', abbr: 'N.B.', population: 866_497, tz: 'America/Moncton', clockLabel: 'Moncton' },
   { id: 'ns', name: 'Nova Scotia', abbr: 'N.S.', population: 1_090_852, tz: 'America/Halifax', clockLabel: 'Halifax' },
-  { id: 'pe', name: 'Prince Edward Island', abbr: 'P.E.I.', population: 181_715, tz: 'America/Halifax', clockLabel: 'Halifax' },
+  { id: 'pe', name: 'Prince Edward Island', abbr: 'P.E.I.', population: 181_715, tz: 'America/Halifax', clockLabel: 'Charlottetown' },
   { id: 'nl', name: 'Newfoundland and Labrador', abbr: 'N.L.', population: 547_910, tz: 'America/St_Johns', clockLabel: "St. John's" },
 ];
 
